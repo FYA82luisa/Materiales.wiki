@@ -1,0 +1,1 @@
+hacer el exel y construir el cuadro  de la integrantes y roles , materiales utilizados .
