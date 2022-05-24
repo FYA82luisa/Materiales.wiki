@@ -4,5 +4,5 @@ la situación del puente es: la manera esta en mal estado ya que el agua contami
 
 problema: el puente puente puede decaer por el debido problema del agua.
 
-solución: con
+solución: seria hacer un puente pero no en el agua  sino en la superficie .
  
